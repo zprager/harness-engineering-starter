@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+.pnp.*
+.venv/
+venv/
+__pycache__/
+*.pyc
+bin/
+obj/
+
+# build output
+dist/
+build/
+out/
+.next/
+*.tsbuildinfo
+
+# env & secrets — never commit
+.env
+.env.*
+!.env.example
+*.pem
+secrets/
+
+# logs & os
+*.log
+.DS_Store
+
+# local Claude overrides (keep settings.json shared; ignore personal ones)
+.claude/settings.local.json
